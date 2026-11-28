@@ -1072,8 +1072,9 @@ img {
    12. RESPONSIVIDADE: CELULARES (ATÉ 600px)
 ========================================================= */
 @media (max-width: 600px) {
-  .top-bar {
-    font-size: 0.74rem;
+  .catalog-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
     text-align: center;
   }
 
