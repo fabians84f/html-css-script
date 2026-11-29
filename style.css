@@ -1068,6 +1068,50 @@ img {
   }
 }
 
+/* ==========================================
+   SEÇÃO DE VÍDEOS - VÍDEOS DE NOSSA NOVA OBRA
+========================================== */
+.videos-block {
+  margin-top: 60px;
+  margin-bottom: 40px;
+}
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.video-card {
+  background: var(--bg-card, #0b192c);
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.08));
+  border-radius: var(--radius, 12px);
+  overflow: hidden;
+}
+
+.video-wrapper {
+  width: 100%;
+  background: #000;
+  /* Formato vertical (celular). Se os vídeos foram gravados deitados, mude para 16 / 9 */
+  aspect-ratio: 9 / 16;
+}
+
+.video-wrapper video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Responsividade no celular: coloca 1 vídeo por linha */
+@media (max-width: 768px) {
+  .videos-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
 /* =========================================================
    12. RESPONSIVIDADE: CELULARES (ATÉ 600px)
 ========================================================= */
