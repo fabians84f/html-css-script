@@ -198,6 +198,18 @@ function closeLightbox() {
   document.getElementById('lightbox').classList.remove('open');
 }
 
+// Faz qualquer foto de produto ou galeria abrir a imagem exata que está na tela
+document.querySelectorAll('.product-img-wrapper, .gallery-item').forEach(item => {
+  item.onclick = function () {
+    const img = this.querySelector('img');
+    const title = this.closest('.product-card')?.querySelector('h3')?.textContent ||
+                  this.querySelector('h4')?.textContent || '';
+    if (img) {
+      openLightbox(img.src, title);
+    }
+  };
+});
+
 // Inicializa as avaliações ao abrir o site
 renderReviews();
 
