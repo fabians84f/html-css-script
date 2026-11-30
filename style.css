@@ -1081,9 +1081,12 @@ img {
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   margin-top: 28px;
+  justify-items: center;
 }
 
 .video-card {
+  width: 100%;
+  max-width: 240px;
   background: var(--bg-card, #0b192c);
   border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.08));
   border-radius: var(--radius, 12px);
@@ -1109,6 +1112,10 @@ img {
   .videos-grid {
     grid-template-columns: 1fr;
     gap: 16px;
+  }
+
+  .video-card {
+    max-width: 280px;
   }
 }
 
